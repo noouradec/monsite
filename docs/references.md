@@ -43,3 +43,5 @@ Cette réference a permis de mieux comprendre le fonctionnement des API. Elle a 
 *Ionic Framework – Official Documentation*. Ionic.
 La documentation officielle d'Ionic m'a servi de référence technique pour le développement de l'app. Elle a notamment permis de consulter les composants de l'interface et les fonctionnalités du framework.
 
+
+
