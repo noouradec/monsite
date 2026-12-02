@@ -134,7 +134,7 @@ J'ai crée une fonction isSimiliar qui verifie d'abord si le texte cherché appa
 ### Travail réalisé
 J'ai d'abord exploré les APIs et avec l'aide de Léna trouvé une dédié aux artistes, donc j'ai crée un fichier ArtistDatabase.ts pour récupérer les artistes depuis l’API et les conserver dans une liste indépendante.
 
-Jai trouvé qu'on a 824 artistes!!
+J'ai trouvé qu'on a 824 artistes!!
 
 Ensuite j'ai ajouté une méthode searchArtists() qui réutilise la logique de recherche existante pour chercher les artistes par nom.
 Pour l'instant l'affichage reste juste le nom des artistes, il faut encore que je leur créer des pages de détails où l'utilisateur se retrouvera quand il cliquera sur son nom.
@@ -220,8 +220,22 @@ J'ai aussi changer le fuzzy search; soit pour la recherche générale et la rech
 Il me reste encore a crée la navigation pour aller de la page de détails d'un artiste aux différentes oeuvres qu'il a crée.
 
 ## Semaine 11 (23 novembre - 29 novembre)
+- Modification de la page de détails d'un artiste
 - Nettoyer le code
 - Debugger 
 
+J'ai trouvé que dans l'api on a pour chaque artiste une liste des liens qui contiennent des informations sur l'artiste(biographie sur le site artpublic montréal, Instagram, Facebook, wikipedia) mais pas tous sont complets donc j'ai fait en sort que la page de détails de chaque artiste affiche dynamiquement les liens disponibles.
+
 J'ai continuer a nettoyer mon code pour éviter la duplication de logique entre les filtres, j'ai clarifier le noms des fonctions et variables, j'ai mieux organiser la logique et rajouter de la documentation.
 J'ai trouvé un bug au niveau de la navigation pour voir une oeuvre d'un artiste spécifique sur la carte; page explorer -> tous les artistes -> page details -> oeuvre -> map. Je soupçonne un problème de transmission ou de gestion de l'état de navigation entre ces étapes, que je dois encore isoler et tester.
+ 
+ 
+## Semaine 12 (30 novembre - 6 decembre)
+
+J'ai décidé d'ajouter un filtre pour la recherche par nom d'artiste; si c'est un collectif ou un artiste individuel ou bien tous. 
+<img src="filtre.png" alt="avant" width="200">
+
+De plus, dans l'affichage listé des découvertes j'ai ajouté le nom de l'artiste en dessous du nom de la découverte pour permettre de différencier les découvertes "Sans titre"
+<img src="sanstitre.png" alt="avant" width="200">
+
+
