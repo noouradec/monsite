@@ -236,6 +236,7 @@ J'ai décidé d'ajouter un filtre pour la recherche par nom d'artiste; si c'est 
 <img src="filtre.png" alt="avant" width="200">
 
 De plus, dans l'affichage listé des découvertes j'ai ajouté le nom de l'artiste en dessous du nom de la découverte pour permettre de différencier les découvertes "Sans titre"
+
 <img src="sanstitre.png" alt="avant" width="200">
 
-
+Finalement, j'ai trouver la source du bug de la navigation, la page ArtistDetails n'était pas placée dans la bonne hiérarchie de navigation, car elle se trouvait en dehors des routes enfants de /tabs/.
